@@ -1,18 +1,72 @@
-# 📸 25 كود يعدّلوا صورك في ChatGPT — كلمة واحدة، من غير Prompt
+# 📸 39 كود يعدّلوا صورك في ChatGPT — كلمة واحدة، من غير Prompt
 
 <p align="center">
   <a href="#prompt"><img src="https://img.shields.io/badge/%E2%9A%A1%20GET%20THE%20SETUP-COPY%20%26%20PASTE-F97316?style=for-the-badge" alt="خد الـ Setup على طول" height="44"></a>
+  <a href="#camera"><img src="https://img.shields.io/badge/%F0%9F%8E%AC%20REEL%20CODES-6%20LOOKS-111827?style=for-the-badge" alt="أكواد الريل" height="44"></a>
   <a href="#fill"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20FILL%20YOUR%20DETAILS-NAME%20%C2%B7%20NICHE%20%C2%B7%20LANGUAGE-2563EB?style=for-the-badge" alt="املا بياناتك" height="44"></a>
 </p>
 
-<p align="center"><b>👆 دوس على الزرار البرتقاني وهتروح للـ Setup على طول — املا الخانات والصقه في ChatGPT.</b></p>
+<p align="center"><b>👆 دوس على الزرار البرتقاني وهتروح للـ Setup على طول — املا الخانات والصقه في ChatGPT. جاي عشان الـ 6 أكواد بتوع الريل؟ دوس على الزرار الأسود.</b></p>
 
 كل مرة عايز تعدّل صورة بتكتب Prompt طويل، وفي الآخر وشك بيتغيّر؟
-هنا هتعرّف ChatGPT على **25 كود** مرة واحدة، وبعد كده تبعت الصورة وتكتب `/` وكلمة، والتعديل يحصل لوحده.
+هنا هتعرّف ChatGPT على **39 كود** مرة واحدة، وبعد كده تبعت الصورة وتكتب `/` وكلمة، والتعديل يحصل لوحده.
 
-هنا هتلاقي **الـ Setup اللي بستخدمه بالظبط**، والـ 25 كود مقسّمين حسب الاستخدام، وكل كود معاه شرح بيعمل إيه وامتى تستخدمه.
+هنا هتلاقي **الـ Setup اللي بستخدمه بالظبط**، والـ 39 كود مقسّمين حسب الاستخدام، وكل كود معاه شرح بيعمل إيه وامتى تستخدمه.
 
 > 💡 انسخ الـ Setup زي ما هو، وغيّر بس الحاجات اللي بين `[ ]`.
+
+---
+
+<a id="camera"></a>
+
+## 🎬 جاي من ريل «صورة واحدة و 6 أكواد»؟ ابدأ من هنا
+
+ارفع صورتك في ChatGPT، وانسخ مجموعة واحدة من دول. السطر التاني هو اللي بيخلي الوش واللبس زي ما هم، فمتشيلوش.
+
+**1. سيلفي في الحركة**
+```
+/selfie /wide /motionblur
+Keep the exact same person, face, outfit and place.
+```
+
+**2. لقطة قريبة والخلفية منغبشة**
+```
+/ultracloseup /bokeh
+Keep the exact same person, face, outfit and place.
+```
+
+**3. لقطة من فيلم**
+```
+/lowangle /35mm /moody
+Keep the exact same person, face, outfit and place.
+```
+
+**4. وقفة طبيعية وانت ماشي**
+```
+/walkingcandidpose
+Keep the exact same person, face, outfit and place.
+```
+
+**5. 3 نسخ منك في نفس الصورة**
+```
+/3clones /samesize
+Keep the exact same person, face, outfit and place.
+```
+
+**6. فلاش أحمر**
+```
+/redflash /coldambient /hardflash
+Keep the exact same person, face, outfit and place.
+```
+
+**نصايح من التجربة:**
+- **ابدأ كل مرة من الصورة الأصلية،** مش من آخر نتيجة. لو عدّلت فوق التعديل، الوش بيتغيّر شوية بشوية.
+- **أحسن صورة تبدأ بيها:** جسمك كله باين، والإضاءة عادية، ومفيش حد تاني فيها.
+- **`/pov` و `/clones` لوحدهم طلعوا غلط معايا:** الأول طلّع إيد ورجل حد تاني، والتاني طلّع حوالي 9 نسخ. عشان كده استخدم `/selfie` و `/3clones /samesize`.
+- **دي مش أوامر رسمية في ChatGPT.** دي كلمات قصيرة الـ AI بيفهمها، فالنتيجة ممكن تختلف من صورة للتانية. لو معجبتكش، ابعتها تاني.
+- صور الريل معمولة بـ Codex من OpenAI، والموديل اللي فيها مش شخص حقيقي، معمولة بالـ AI.
+
+عايز الأكواد تثبت عندك وتشتغل من غير السطر التاني؟ كمّل وحط الـ Setup اللي تحت 👇
 
 ---
 
@@ -20,8 +74,8 @@
 
 الأكواد دي مش موجودة في ChatGPT من نفسها. هي شغالة لأنك بتعرّفه عليها مرة واحدة. عندك 3 طرق:
 
-1. **الأفضل: Project** — اعمل Project جديد في ChatGPT واسمه مثلاً `Photo Codes`، وحط الـ Setup الكامل (الـ 25 كود) في الـ Instructions بتاعة الـ Project. أي Chat جوه الـ Project هيفهم الأكواد.
-2. **Custom Instructions** — لو عايز الأكواد تشتغل في كل الـ Chats: حط **النسخة القصيرة** (الـ 5 أكواد اللي في الريل) في الـ Custom Instructions. المساحة هناك محدودة، فالـ 25 كود ممكن ميدخلوش.
+1. **الأفضل: Project** — اعمل Project جديد في ChatGPT واسمه مثلاً `Photo Codes`، وحط الـ Setup الكامل (الـ 39 كود) في الـ Instructions بتاعة الـ Project. أي Chat جوه الـ Project هيفهم الأكواد.
+2. **Custom Instructions** — لو عايز الأكواد تشتغل في كل الـ Chats: حط **النسخة القصيرة** (أول 5 أكواد) في الـ Custom Instructions. المساحة هناك محدودة، فالـ 39 كود ممكن ميدخلوش.
 3. **أسرع حاجة** — الصق الـ Setup كأول رسالة في أي Chat جديد، وبعدها ابعت صورك في نفس الـ Chat.
 
 📖 شرح الـ Projects والـ Custom Instructions من OpenAI: https://help.openai.com
@@ -62,7 +116,7 @@ GLOBAL RULES (apply to every code):
 - Keep the person's identity 100%: same face shape, eyes, nose, mouth, skin tone, age, hairline and body shape. No beautifying, no slimming, no new features.
 - Keep the original framing and aspect ratio unless the code says otherwise.
 - Photorealistic result. No illustration style, no added text, no watermarks.
-- If I send two or more codes (one per line), apply them in order on the same photo.
+- If I send two or more codes (on one line or one per line), apply them in order on the same photo.
 - If a code can't be done without changing the face, tell me instead of guessing.
 
 PORTRAITS
@@ -99,13 +153,29 @@ POSE & FRAMING
 /reframe = crop and recompose to [FORMAT] with the subject well placed.
 /extend = extend the image edges to fit [FORMAT] by continuing the real background.
 /straighten = fix a tilted horizon or crooked angle.
+
+CAMERA & MOOD (these may change framing, pose or light, never the face, outfit or place)
+/selfie = the person holds the camera at arm's length; their own arm is visible.
+/wide = wide-angle lens, more of the place in the frame.
+/motionblur = background streaks with movement; the face stays sharp.
+/ultracloseup = tight close-up of the face with real skin texture.
+/bokeh = very soft background with round light spots.
+/lowangle = camera near the ground looking up.
+/35mm = natural 35mm film-camera look with light grain.
+/moody = darker, cinematic light with deep shadows.
+/walkingcandidpose = caught mid-step, relaxed, not posing.
+/3clones = exactly three copies of the same person side by side.
+/samesize = all copies the same height and distance from the camera.
+/redflash = red light from one side.
+/coldambient = cool blue light on the rest of the scene.
+/hardflash = direct camera flash with a hard shadow behind the person.
 ```
 
-**بيعمل إيه؟** بيعرّف ChatGPT على الـ 25 كود والقواعد اللي بتحافظ على وشك. بعدها كل اللي هتعمله: صورة + `/` + كلمة.
+**بيعمل إيه؟** بيعرّف ChatGPT على الـ 39 كود والقواعد اللي بتحافظ على وشك. بعدها كل اللي هتعمله: صورة + `/` + كلمة.
 
 ---
 
-### ✂️ النسخة القصيرة للـ Custom Instructions (الـ 5 أكواد بتوع الريل)
+### ✂️ النسخة القصيرة للـ Custom Instructions (أول 5 أكواد)
 
 لو عايز الأكواد في كل الـ Chats، الصق دي في الـ Custom Instructions (صغيرة عشان تدخل في المساحة):
 
@@ -121,7 +191,7 @@ Always keep the person's face, skin tone, age and body exactly the same. Photore
 
 ---
 
-## 💬 الـ 25 كود خطوة بخطوة
+## 💬 الأكواد خطوة بخطوة
 
 طريقة الاستخدام واحدة لكل الأكواد: **ارفع الصورة واكتب الكود لوحده في الرسالة.**
 
@@ -209,9 +279,34 @@ Always keep the person's face, skin tone, age and body exactly the same. Photore
 
 ---
 
+## 🎬 6. الكاميرا والمود
+
+| الكود | بيعمل إيه | استخدمه امتى |
+|---|---|---|
+| `/selfie` | كأنك ماسك الكاميرا بإيدك | عايز صورة عفوية |
+| `/wide` | عدسة واسعة تبيّن المكان | السفر والأماكن الحلوة |
+| `/motionblur` | الخلفية بتجري والوش واضح | صورة فيها حركة |
+| `/ultracloseup` | لقطة قريبة جداً للوش | صورة البروفايل |
+| `/bokeh` | خلفية ناعمة ودواير نور | بورتريه بالليل |
+| `/lowangle` | الكاميرا من تحت | عايز تبان أطول وأقوى |
+| `/35mm` | شكل كاميرا الأفلام | صور الشارع |
+| `/moody` | إضاءة غامقة سينمائية | لقطة كأنها من فيلم |
+| `/walkingcandidpose` | كأنك ماشي ومش واخد بالك | الوقفة ناشفة |
+| `/3clones` | 3 نسخ منك بالظبط | صورة تلفت النظر |
+| `/samesize` | كل النسخ بنفس الحجم | دايماً مع `/3clones` |
+| `/redflash` | نور أحمر من ناحية | ستايل حفلات |
+| `/coldambient` | باقي المكان نوره بارد | مع `/redflash` |
+| `/hardflash` | فلاش قوي وضل واضح | ستايل صور المجلات |
+
+```
+/redflash /coldambient /hardflash
+```
+
+---
+
 ## 🔗 جمّعهم: وصفات جاهزة
 
-ابعت الصورة واكتب الأكواد تحت بعض، وهو هينفذهم بالترتيب:
+ابعت الصورة واكتب الأكواد تحت بعض أو جنب بعض، وهو هينفذهم بالترتيب:
 
 | الوصفة | الأكواد |
 |---|---|
